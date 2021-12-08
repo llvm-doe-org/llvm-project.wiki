@@ -31,6 +31,12 @@ by namespace:
   - Contact: Valentin Clement
   - Internal links:
     [Issues](https://github.com/llvm-doe-org/llvm-project/labels/flacc)
+- `kitsune`
+  - Summary: Kitsune is developing a parallel representation for LLVM.
+  - Contact: George Stelle
+  - Internal links:
+    [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=kitsune)
+  - External links: [Repo](https://github.com/lanl/kitsune)
 - `sollve`
   - Summary: These branches contain multiple efforts within the ECP
     SOLLVE project.
