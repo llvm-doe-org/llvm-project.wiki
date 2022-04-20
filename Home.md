@@ -22,7 +22,7 @@ by namespace:
     [Project
     Board](https://github.com/llvm-doe-org/llvm-project/projects/1),
     [Issues](https://github.com/llvm-doe-org/llvm-project/labels/clacc),
-    [ExCL CI](https://gitlab-premium-ext.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain),
+    [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain),
     [Ascent CI](https://code.ornl.gov/ecpcitest/proteas/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain)
   - External links: [Website](https://csmd.ornl.gov/project/clacc)
 - `flacc`
@@ -43,7 +43,7 @@ by namespace:
   - Contact: Michael Kruse
   - Internal links:
     [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=sollve),
-    [ExCL CI](https://gitlab-premium-ext.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=sollve%2Fpragma-clang-loop)
+    [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=sollve%2Fpragma-clang-loop)
 - `doe`
   - Summary: This is a common integration point for DOE projects, but
     currently it just tracks upstream [LLVM's `main`
@@ -56,7 +56,7 @@ by namespace:
     tags so that CI results can be compared with DOE projects.
   - Internal links:
     [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=llvm.org),
-    [ExCL CI](https://gitlab-premium-ext.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=llvm.org%2Fmain),
+    [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=llvm.org%2Fmain),
     [Ascent CI](https://code.ornl.gov/ecpcitest/proteas/llvm-project/-/pipelines?page=1&scope=all&ref=llvm.org%2Fmain)
   - External links: [Website](https://llvm.org/),
     [Repo](https://github.com/llvm/llvm-project/)
