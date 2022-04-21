@@ -1,3 +1,6 @@
+**NOTICE**: _In April, 2022, nightly CI results for ExCL migrated to a new server.  ExCL CI links below have been updated._
+
+
 The LLVM DOE Fork is a fork of [upstream
 LLVM](https://github.com/llvm/llvm-project/) that hosts multiple
 DOE-funded projects to facilitate collaboration, integration, and nightly CI testing.
