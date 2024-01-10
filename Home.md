@@ -45,8 +45,7 @@ by namespace:
     SOLLVE project.
   - Contact: Michael Kruse
   - Internal links:
-    [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=sollve),
-    [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=sollve%2Fpragma-clang-loop)
+    [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=sollve)
 - `doe`
   - Summary: This is a common integration point for DOE projects, but
     currently it just tracks upstream [LLVM's `main`
