@@ -26,7 +26,7 @@ by namespace:
     Board](https://github.com/llvm-doe-org/llvm-project/projects/1),
     [Issues](https://github.com/llvm-doe-org/llvm-project/labels/clacc),
     [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain),
-    [Frontier CI on Crusher](https://code.olcf.ornl.gov/ci/ums025/dev/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain)
+    [Frontier CI](https://code.olcf.ornl.gov/ci/ums025/dev/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain)
   - External links: [Website](https://csmd.ornl.gov/project/clacc)
 - `flacc`
   - Summary: Flacc is developing OpenACC support for Fortran by
@@ -59,7 +59,7 @@ by namespace:
   - Internal links:
     [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=llvm.org),
     [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=llvm.org%2Fmain),
-    [Frontier CI on Crusher](https://code.olcf.ornl.gov/ci/ums025/dev/llvm-project/-/pipelines?page=1&scope=all&ref=llvm.org%2Fmain)
+    [Frontier CI](https://code.olcf.ornl.gov/ci/ums025/dev/llvm-project/-/pipelines?page=1&scope=all&ref=llvm.org%2Fmain)
   - External links: [Website](https://llvm.org/),
     [Repo](https://github.com/llvm/llvm-project/)
 
