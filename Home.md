@@ -24,8 +24,7 @@ by namespace:
     [Branches](https://github.com/llvm-doe-org/llvm-project/branches/all?query=clacc),
     [Project
     Board](https://github.com/llvm-doe-org/llvm-project/projects/1),
-    [Issues](https://github.com/llvm-doe-org/llvm-project/labels/clacc),
-    [ExCL CI](https://code.ornl.gov/llvm-doe/llvm-project/-/pipelines?page=1&scope=all&ref=clacc%2Fmain)
+    [Issues](https://github.com/llvm-doe-org/llvm-project/labels/clacc)
   - External links: [Website](https://csmd.ornl.gov/project/clacc)
 - `flacc`
   - Summary: Flacc is developing OpenACC support for Fortran by
